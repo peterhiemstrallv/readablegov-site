@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#ffffff,#22201d);--ink:light-dark(#111111,#f1eee9);--soft:light-dark(#4a4641,#b9b3ab);--line:light-dark(#cfcac2,#3a3632);--acc:light-dark(#c8371e,#ff6a4d);--acctx:light-dark(#a3290f,#ff8a70);--ok:light-dark(#1f6b3a,#6fcf8f)}
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f9,#0f1726);--panel:light-dark(#ffffff,#18233a);--ink:light-dark(#14213d,#eef2f8);--soft:light-dark(#4b5565,#b4bfd0);--line:light-dark(#d6dbe3,#2c3a55);--acc:light-dark(#c2410c,#fb8c4a);--acctx:light-dark(#9a3412,#fdba8c);--ok:light-dark(#1f6b3a,#6fcf8f);--navy:#14213d}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
@@ -27,7 +27,7 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .logo span{color:var(--acc)}
 nav{display:flex;gap:20px;flex-wrap:wrap;font-size:15px}
 nav a{text-decoration:none}
-.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:6px;min-height:44px}
+.btn{display:inline-block;background:light-dark(#c2410c,#c2410c);color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:6px;min-height:44px}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;padding:56px 0 64px}
 h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 20px;font-weight:700}
 h2{font-size:clamp(28px,3.4vw,38px);line-height:1.1;margin:0 0 16px}
@@ -38,7 +38,7 @@ h3{font-size:19px;margin:0 0 6px}
 .doc{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px;font-size:14px}
 .doc b{display:block;font-size:13px;margin-bottom:10px}
 .doc .bad{color:var(--acctx)}.doc .good{color:var(--ok)}
-.scan{height:200px;border-radius:4px;background:repeating-linear-gradient(0deg,light-dark(#d9d4cc,#2c2925) 0 2px,transparent 2px 14px),light-dark(#f2efe9,#1c1a17);filter:blur(.4px);position:relative}
+.scan{height:200px;border-radius:4px;background:repeating-linear-gradient(0deg,light-dark(#d5d9e0,#2c3a55) 0 2px,transparent 2px 14px),light-dark(#eef1f5,#141d30);filter:blur(.4px);position:relative}
 .scan::after{content:"image only, no text";position:absolute;inset:auto 8px 8px auto;font-size:12px;color:var(--soft)}
 .field{border:1px solid var(--line);border-radius:4px;padding:6px 8px;margin:6px 0 10px;font-size:13px}
 .field small{display:block;color:var(--ok);font-size:12px}
@@ -46,6 +46,7 @@ h3{font-size:19px;margin:0 0 6px}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:28px}
 .steps div{border-top:3px solid var(--ink);padding-top:14px}
 .steps div:nth-child(2){border-color:var(--acc)}
+header{background:var(--panel)}
 section{padding:64px 0}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:24px}
 .fact strong{display:block;font-size:clamp(30px,4vw,44px);line-height:1;margin-bottom:8px}
@@ -59,11 +60,11 @@ td:first-child{font-weight:700}
 .plan.main{border:2px solid var(--acc)}
 .price{font-size:32px;font-weight:700;margin:6px 0 2px}
 .plan ul{padding-left:18px;margin:14px 0 0}
-.cta{background:var(--ink);color:var(--bg);padding:64px 0}
+.cta{background:var(--navy);color:#f4f6f9;padding:64px 0}
 .cta .lead{color:inherit;opacity:.8}
 .cta a.mail{font-weight:700;font-size:22px}
 .faq{max-width:52em}.faq details{border-bottom:1px solid var(--line);padding:14px 0}.faq summary{font-weight:700;cursor:pointer;min-height:24px}.faq p{margin:10px 0 0;color:var(--soft)}
-.who{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.who{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;margin-top:20px}
 .small{font-size:15px;color:var(--soft)}
 @media(max-width:900px){.who{grid-template-columns:minmax(0,1fr)}}
 footer{padding:28px 0;font-size:14px;color:var(--soft)}
@@ -153,9 +154,12 @@ footer{padding:28px 0;font-size:14px;color:var(--soft)}
   </div>
 </div></section>
 
-<div class="band" id="about"><div class="wrap who">
-  <div><h2>Who we are</h2><p>ReadableGov is run by Peter Hiemstra through Lowlands Ventures LLC. We build software that does the repetitive part of document repair, and a person checks every file before it goes back to you.</p></div>
+<div class="band" id="about"><div class="wrap">
+  <h2>Who we are</h2>
+  <div class="who">
+  <div><h3>Who runs it</h3><p>ReadableGov is run by Peter Hiemstra through Lowlands Ventures LLC. We build software that does the repetitive part of document repair, and a person checks every file before it goes back to you.</p></div>
   <div><h3>What you can expect</h3><p>A reply within one business day. One contact person. A written list of every document we touched, so you can show your work if a complaint arrives.</p></div>
+  </div>
 </div></div>
 
 <div class="cta" id="scan"><div class="wrap">
